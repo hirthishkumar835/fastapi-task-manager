@@ -1,0 +1,6 @@
+{
+  "name": "FastAPI Task Manager",
+  "description": "A Python/FastAPI Task Manager with JWT Authentication and SQLite backend, accompanied by a clean React frontend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
